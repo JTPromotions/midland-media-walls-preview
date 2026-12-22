@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midland Media Walls | Professionally Built Media Walls</title>
+<meta name="description" content="Midland Media Walls are the go to specialists in building your bespoke dream media wall. Premium packages, panoramic electric fires and free quotes.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#131516;--coal:#1c1f21;--amber:#ffb600;--amber2:#f5b93c;--paper:#fffdf9;--mist:#f2f3f5;--line:rgba(19,21,22,.1);--mute:#5d6468}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.top{background:var(--ink);color:#fff;font-size:14px}.top .wrap{display:flex;justify-content:space-between;align-items:center;height:44px}
+.top a.tel{font-weight:600;letter-spacing:.02em}.top a.tel:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--amber);margin-right:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:15px 28px;font-weight:700;font-size:15px;background:var(--amber);color:var(--ink);transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,182,0,.35)}.btn.sm{padding:8px 18px;font-size:13px}
+.btn.dark{background:var(--ink);color:#fff}.btn.dark:hover{box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}.btn.ghost:hover{background:#fff;color:var(--ink)}
+header{position:sticky;top:0;z-index:40;background:rgba(255,253,249,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+header img{height:50px;width:auto}
+nav{display:flex;gap:30px;font-weight:600;font-size:15px}nav a{position:relative;padding:6px 0}
+nav a:after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--amber);transition:width .25s}nav a:hover:after{width:100%}
+.bag{position:relative;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:11px 20px;font-weight:700;font-size:14px}
+.bag b{background:var(--amber);color:var(--ink);border-radius:999px;padding:1px 8px;margin-left:8px}
+.burger{display:none;background:none;border:0;font-size:26px}
+.hero{position:relative;min-height:calc(100svh - 128px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:slow 18s ease-out forwards}
+@keyframes slow{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,14,15,.72) 0%,rgba(13,14,15,.35) 45%,rgba(13,14,15,0) 70%),linear-gradient(0deg,rgba(13,14,15,.5),rgba(13,14,15,0) 40%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:90px;padding-bottom:84px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+.dark .eyebrow,.eyebrow.ink{color:#a87800}
+h1{font-size:clamp(42px,6.6vw,92px);line-height:1.02;font-weight:800;letter-spacing:-.035em;max-width:11ch;margin:18px 0 22px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero p{font-size:clamp(17px,1.5vw,21px);max-width:46ch;color:rgba(255,255,255,.92);margin-bottom:34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.strip{background:var(--ink);color:#fff}.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1px}
+.strip div{padding:30px 22px;border-left:1px solid rgba(255,255,255,.1)}.strip div:first-child{border:0;padding-left:0}
+.strip b{display:block;font-size:17px;margin-bottom:4px}.strip span{color:rgba(255,255,255,.65);font-size:14px}
+section{padding:110px 0}h2{font-size:clamp(32px,4vw,56px);line-height:1.06;letter-spacing:-.03em;font-weight:800;margin:14px 0 20px}
+.lead{font-size:19px;color:var(--mute);max-width:60ch}
+.two{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.stack{position:relative}.stack img{border-radius:22px;box-shadow:0 30px 70px rgba(19,21,22,.18)}
+.stack img.b{position:absolute;right:-26px;bottom:-46px;width:46%;border:8px solid var(--paper)}
+.pack{background:var(--ink);color:#fff;border-radius:34px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.pack .txt{padding:70px 64px}.pack img{width:100%;height:100%;object-fit:cover}
+.pack ul{list-style:none;margin:26px 0 34px;display:grid;gap:13px}.pack li{display:flex;gap:14px;color:rgba(255,255,255,.88)}
+.pack li:before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23131516' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+.price{display:flex;align-items:baseline;gap:14px;margin-bottom:28px}.price b{font-size:54px;letter-spacing:-.03em;color:var(--amber)}.price span{color:rgba(255,255,255,.65)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.grid a{position:relative;overflow:hidden;border-radius:20px;aspect-ratio:4/3;background:var(--mist)}.grid a.t{grid-row:span 2;aspect-ratio:auto}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.grid a:hover img{transform:scale(1.06)}
+.shop{background:var(--mist)}
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;margin-top:50px}
+.prod .pic{background:#fff;border-radius:28px;padding:34px;position:sticky;top:110px;box-shadow:0 20px 60px rgba(19,21,22,.08)}
+.prod h3{font-size:38px;letter-spacing:-.025em;line-height:1.1}.prod .from{font-size:30px;font-weight:800;margin:10px 0 18px}
+.opt{margin-top:26px}.opt label{display:block;font-weight:700;font-size:14px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips button{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:13px 18px;font-weight:600;font-size:15px;transition:.2s}
+.chips button.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.buy{display:flex;gap:12px;margin-top:30px;align-items:center}.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;background:#fff}
+.qty button{width:44px;height:50px;border:0;background:none;font-size:20px}.qty span{width:28px;text-align:center;font-weight:700}
+.spec{margin-top:36px;border-top:1px solid var(--line)}.spec div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}.spec div span:first-child{color:var(--mute)}
+.feat{margin-top:26px;display:grid;gap:9px;list-style:none;color:#353a3d;font-size:15.5px}.feat li{padding-left:22px;position:relative}.feat li:before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.quote{background:var(--amber);border-radius:34px;padding:76px 64px;display:grid;grid-template-columns:1.3fr 1fr;gap:60px;align-items:center}
+.quote blockquote{font-size:clamp(22px,2.3vw,31px);line-height:1.35;font-weight:600;letter-spacing:-.015em}.quote cite{display:block;margin-top:22px;font-style:normal;font-weight:700}
+.terms{background:var(--ink);color:#fff;border-radius:24px;padding:38px}.terms h4{font-size:20px;margin-bottom:18px}.terms div{display:flex;gap:18px;align-items:center;padding:14px 0;border-top:1px solid rgba(255,255,255,.12)}.terms b{font-size:30px;color:var(--amber);width:86px}
+details{border-bottom:1px solid var(--line);padding:22px 0}summary{font-weight:700;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between}summary:after{content:"+";font-size:26px;line-height:1;color:#a87800}details[open] summary:after{content:"\2212"}details p{margin-top:12px;color:var(--mute);max-width:70ch}
+.contact{background:var(--ink);color:#fff}.contact .lead{color:rgba(255,255,255,.7)}.contact .eyebrow{color:var(--amber)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--coal);padding:38px;border-radius:26px}
+form label{font-size:13px;font-weight:600;color:rgba(255,255,255,.75);display:grid;gap:8px}form .full{grid-column:1/-1}
+input,select,textarea{font:inherit;color:#fff;background:#111314;border:1.5px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 15px;width:100%}input:focus,select:focus,textarea:focus{outline:0;border-color:var(--amber)}
+.bigtel{font-size:clamp(34px,4vw,54px);font-weight:800;letter-spacing:-.03em;color:var(--amber);display:block;margin:20px 0}
+footer{background:#0c0d0e;color:rgba(255,255,255,.6);padding:44px 0;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer img{height:40px;filter:invert(1)}
+.drawer{position:fixed;inset:0 0 0 auto;width:min(440px,100%);background:#fff;z-index:60;transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:-30px 0 80px rgba(0,0,0,.25)}
+.drawer.open{transform:none}.scrim{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:55;opacity:0;pointer-events:none;transition:.3s}.scrim.open{opacity:1;pointer-events:auto}
+.drawer header{position:static;background:#fff;padding:0 26px;height:74px;display:flex;justify-content:space-between;align-items:center}.drawer h4{font-size:20px}
+.items{flex:1;overflow:auto;padding:10px 26px}.item{display:grid;grid-template-columns:74px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}.item img{border-radius:12px;background:var(--mist)}.item small{color:var(--mute);display:block}.item button{background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+.sum{padding:24px 26px;border-top:1px solid var(--line)}.sum div{display:flex;justify-content:space-between;font-weight:800;font-size:20px;margin-bottom:16px}.sum .btn{width:100%;justify-content:center}.sum p{font-size:13px;color:var(--mute);margin-top:12px;text-align:center}
+.x{background:none;border:0;font-size:28px;line-height:1}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){nav{display:none;position:absolute;top:84px;left:0;right:0;background:var(--paper);flex-direction:column;padding:20px 28px;gap:16px;border-bottom:1px solid var(--line)}nav.open{display:flex}.burger{display:block}.two,.pack,.prod,.quote{grid-template-columns:1fr;gap:40px}.pack .txt,.quote{padding:44px 28px}.strip .wrap{grid-template-columns:1fr 1fr}.strip div{border:0;padding:18px 0}.grid{grid-template-columns:1fr 1fr}.grid a.t{grid-row:auto;aspect-ratio:4/3}section{padding:72px 0}form{grid-template-columns:1fr;padding:24px}.stack img.b{right:0}.prod .pic{position:static}.hero:after{background:linear-gradient(0deg,rgba(13,14,15,.82),rgba(13,14,15,.2) 75%)}header img{height:42px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a class="tel" href="tel:07710158581">07710 158581</a><a class="btn sm" href="#contact">Free Quote</a></div></div>
+<header><div class="wrap">
+<a href="#top"><img src="img/logo.png" alt="Midland Media Walls"></a>
+<nav id="nav"><a href="#about">About Us</a><a href="#packages">Media Wall Packages</a><a href="#work">Our Work</a><a href="#shop">Shop</a><a href="#testimonials">Testimonials</a><a href="#faq">FAQs</a><a href="#contact">Contact Us</a></nav>
+<div style="display:flex;gap:10px;align-items:center"><button class="bag" id="bagBtn">Basket<b id="count">0</b></button><button class="burger" id="burger" aria-label="Menu">&#9776;</button></div>
+</div></header>
+
+<div class="hero" id="top"><img src="img/hero.jpg" alt="A finished media wall with a panoramic electric fire">
+<div class="wrap"><span class="eyebrow">Midland Media Walls</span>
+<h1>Professionally Built Media Walls</h1>
+<p>Midland Media Walls are the go to specialists in building your bespoke dream media wall. It's all we do!</p>
+<div class="cta"><a class="btn" href="#contact">Get a free quote</a><a class="btn ghost" href="#packages">View the package</a></div></div></div>
+
+<div class="strip"><div class="wrap">
+<div><b>Over 30 years</b><span>in the fireplace industry</span></div>
+<div><b>Qualified electricians</b><span>on every installation team</span></div>
+<div><b>British made fires</b><span>full parts and labour warranty</span></div>
+<div><b>Free quotes</b><span>bespoke designs to fit your room</span></div>
+</div></div>
+
+<section id="about"><div class="wrap two">
+<div class="rv"><span class="eyebrow ink">About us</span><h2>Honesty, integrity and experience</h2>
+<p class="lead">Midland Media Walls was founded by 2 individuals with over 30 years' experience in the fireplace industry and extensive experience in domestic design and build, with the sole aim of providing the complete solution to the perfect media wall.</p>
+<p class="lead" style="margin-top:18px">All our installation teams are made up of qualified electricians and experienced tradesmen in carpentry and plastering, and above all are customer service focused, ensuring a smooth and friendly experience for the client.</p>
+<a class="btn dark" style="margin-top:32px" href="#contact">Talk to us</a></div>
+<div class="stack rv"><img src="img/wall-a.jpg" alt="Media wall with shelving and fire"><img class="b" src="img/g2.jpg" alt="Media wall detail"></div>
+</div></section>
+
+<section id="packages" style="padding-top:20px"><div class="wrap"><div class="pack rv">
+<div class="txt"><span class="eyebrow">Premium Media Wall Package</span><h2>Includes hi-end branded electric fire</h2>
+<p style="color:rgba(255,255,255,.75)">Choose from one of our custom packages or alternatively a bespoke design to fit your requirements. All our designs include the following:</p>
+<ul><li>Wall mounted cantilever TV bracket</li><li>All required electrical points and sockets</li><li>Lighting (where applicable)</li><li>Electric fire and TV installation</li><li>Profile matched skirting (where possible)</li><li>Painted finish (optional extra)</li><li>British made fire with full parts and labour warranty, or the customer can supply their own</li></ul>
+<div class="price"><span>With 1000mm British made fire from</span><b>£3,250</b></div>
+<a class="btn" href="#contact">Contact us for a free quote</a></div>
+<img src="img/package.jpg" alt="Premium media wall package"></div></div></section>
+
+<section id="work"><div class="wrap"><div class="rv"><span class="eyebrow ink">Our work</span><h2>Recently built media walls</h2><p class="lead">Every wall is designed around the room, the TV and the fire. Here are some of our finished installations.</p></div>
+<div class="grid rv"><a class="t"><img src="img/tall.jpg" alt="Finished media wall"></a><a><img src="img/g1.jpg" alt="Finished media wall"></a><a><img src="img/g3.jpg" alt="Finished media wall"></a><a><img src="img/g4.jpg" alt="Finished media wall"></a><a><img src="img/g5.jpg" alt="Finished media wall"></a><a><img src="img/g6.jpg" alt="Finished media wall"></a><a><img src="img/wall-b.jpg" alt="Finished media wall"></a></div></div></section>
+
+<section id="shop" class="shop"><div class="wrap"><div class="rv"><span class="eyebrow ink">Shop</span><h2>Panoramic electric fires</h2></div>
+<div class="prod">
+<div class="pic rv"><img src="img/panoramic.png" alt="Panoramic Electric Fire"></div>
+<div class="rv"><h3>Panoramic Range</h3><div class="from" id="price">£1,299.00</div>
+<p style="color:var(--mute)">Experience a whole new level of luxury with our Panoramic Electric Fires, designed to be the focal point of your media wall. These fires offer a stunning, wide view of realistic flames from three sides, creating a breathtaking feature in any room. With customisable flame colours, fuel bed colours and LED lighting, you can create the perfect ambiance at the touch of a button.</p>
+<div class="opt"><label>Models</label><div class="chips" id="models"><button class="on" data-v="1270mm / 50inch">1270mm / 50inch</button><button data-v="1524mm / 60inch">1524mm / 60inch</button><button data-v="1828mm / 72inch">1828mm / 72inch</button></div></div>
+<div class="opt"><label>Silver Birch &amp; Wood Chip Base</label><div class="chips" id="base"><button data-v="Yes">Yes</button><button class="on" data-v="No">No</button></div></div>
+<div class="buy"><div class="qty"><button id="minus">&minus;</button><span id="q">1</span><button id="plus">+</button></div><button class="btn dark" id="add" style="flex:1;justify-content:center">Add to basket</button></div>
+<ul class="feat"><li>Premium Panoramic Fire with 3 sided panoramic glass</li><li>6 flame colours and real cinderwood fuel effect</li><li>Thermostatically controlled 900 to 1800W concealed fan heater</li><li>Remote control with 11 ember colours and 11 down light colours</li><li>Memory function and timer, 0.5 to 8 hours</li><li>Comes with 2 years manufacturer warranty</li></ul>
+<div class="spec"><div><span>Models</span><span>1270 | 1524 | 1828 Panoramic</span></div><div><span>Width</span><span>1270mm | 1524mm | 1828mm</span></div><div><span>Height</span><span>470mm</span></div><div><span>Depth</span><span>270mm</span></div><div><span>Heater</span><span>900W to 1800W</span></div><div><span>Timer</span><span>0.5 hours to 8 hours</span></div><div><span>Flame</span><span>6 flame effects + brightness</span></div><div><span>Fuel bed</span><span>Real cinderwood, 11 colour variations</span></div><div><span>Lighting effects</span><span>11 down light colours</span></div></div>
+</div></div></div></section>
+
+<section id="testimonials"><div class="wrap"><div class="quote rv">
+<div><span class="eyebrow ink">Some kind words from our customers</span><blockquote style="margin-top:18px">"The installation team filled me with confidence and the project ran smoothly from start to finish. They were proficient and extremely knowledgeable and I am 101% happy with the end result. I would highly recommend Midland Media Walls to anyone."<cite>Donna Hawkins</cite></blockquote></div>
+<div class="terms"><h4>Payment terms</h4><div><b>50%</b><span>Deposit on confirmation of order</span></div><div><b>25%</b><span>First day of build</span></div><div><b>25%</b><span>Balance on day of completion</span></div></div>
+</div></div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap two" style="align-items:start">
+<div class="rv"><span class="eyebrow ink">We're here to help</span><h2>Frequently asked questions</h2><p class="lead">We will adapt any situation for your requirements to build your bespoke media wall. Satisfaction guaranteed.</p></div>
+<div class="rv"><details><summary>Are your quotes no obligation?</summary><p>Call us on 07710 158581 or send the form below and we will talk you through it.</p></details><details><summary>Do you offer a warranty for your work?</summary><p>Our British made fires come with a full parts and labour warranty. Ask us about cover on your build when you get your quote.</p></details><details><summary>Are you insured?</summary><p>Ask us when you enquire and we will confirm the details for you.</p></details><details><summary>Do you supply your own materials?</summary><p>Ask us when you enquire and we will confirm the details for you.</p></details><details><summary>Can customers supply their own fire?</summary><p>Yes. Our package includes a British made fire, or the customer can supply their own.</p></details><details><summary>Do you offer financing?</summary><p>Ask us when you enquire and we will confirm the details for you.</p></details></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap two" style="align-items:start">
+<div class="rv"><span class="eyebrow">Contact us</span><h2>How can we help you?</h2><p class="lead">Tell us about your wall and we will come back to you with a free quote.</p><a class="bigtel" href="tel:07710158581">07710 158581</a><p class="lead">Call us today</p></div>
+<form class="rv" id="form"><label class="full">Choose type of enquiry<select required><option>I would like a quote</option><option>I have an enquiry</option></select></label>
+<label>Your name<input required></label><label>Your email address<input type="email" required></label><label>Your postcode<input required></label><label>Your telephone number<input type="tel" required></label>
+<label>Width of media wall area<input></label><label>Total width of wall<input></label><label class="full">TV size<select><option>Not sure yet</option><option>55 inch</option><option>65 inch</option><option>75 inch</option><option>85 inch</option><option>Other</option></select></label>
+<label class="full">Tell us about your wall<textarea rows="4"></textarea></label>
+<button class="btn full" style="justify-content:center">Submit your enquiry</button><p class="full" id="sent" style="display:none;color:var(--amber);font-weight:600">Thank you. This is a preview of the new site, so please call 07710 158581 for now.</p></form>
+</div></section>
+
+<footer><div class="wrap"><img src="img/logo.png" alt="Midland Media Walls"><span>Midland Media Walls. Professionally built media walls.</span><a href="tel:07710158581">07710 158581</a></div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer"><header><h4>Your basket</h4><button class="x" id="close" aria-label="Close">&times;</button></header><div class="items" id="items"></div><div class="sum"><div><span>Total</span><span id="total">£0.00</span></div><button class="btn dark" id="checkout">Checkout</button><p id="note">Prices include the options you chose.</p></div></aside>
+
+<script>
+const P={"1270mm / 50inch":{Yes:1329,No:1299},"1524mm / 60inch":{Yes:1529,No:1499},"1828mm / 72inch":{Yes:1729,No:1699}};
+const $=s=>document.querySelector(s),gbp=n=>"£"+n.toLocaleString("en-GB",{minimumFractionDigits:2});
+let model="1270mm / 50inch",base="No",q=1,cart=JSON.parse(localStorage.getItem("mmw-cart")||"[]");
+function pick(id,set){document.querySelectorAll(id+" button").forEach(b=>b.onclick=()=>{document.querySelectorAll(id+" button").forEach(x=>x.classList.remove("on"));b.classList.add("on");set(b.dataset.v);$("#price").textContent=gbp(P[model][base])})}
+pick("#models",v=>model=v);pick("#base",v=>base=v);
+$("#plus").onclick=()=>{$("#q").textContent=++q};$("#minus").onclick=()=>{q=Math.max(1,q-1);$("#q").textContent=q};
+function draw(){localStorage.setItem("mmw-cart",JSON.stringify(cart));$("#count").textContent=cart.reduce((a,i)=>a+i.q,0);
+$("#items").innerHTML=cart.length?cart.map((i,k)=>`<div class="item"><img src="img/panoramic.png" alt=""><div><b>Panoramic Range</b><small>${i.model}</small><small>Silver birch base: ${i.base}</small><small>Qty ${i.q}</small><button data-k="${k}">Remove</button></div><b>${gbp(P[i.model][i.base]*i.q)}</b></div>`).join(""):'<p style="padding:30px 0;color:#5d6468">Your basket is empty.</p>';
+$("#total").textContent=gbp(cart.reduce((a,i)=>a+P[i.model][i.base]*i.q,0));
+document.querySelectorAll("#items button").forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.k,1);draw()})}
+function open(o){$("#drawer").classList.toggle("open",o);$("#scrim").classList.toggle("open",o)}
+$("#add").onclick=()=>{const f=cart.find(i=>i.model==model&&i.base==base);f?f.q+=q:cart.push({model,base,q});draw();open(true)};
+$("#bagBtn").onclick=()=>open(true);$("#close").onclick=$("#scrim").onclick=()=>open(false);
+$("#checkout").onclick=()=>{$("#note").textContent=cart.length?"Checkout will be connected when the new site goes live. Call 07710 158581 to order today.":"Add a fire to your basket first."};
+$("#burger").onclick=()=>$("#nav").classList.toggle("open");document.querySelectorAll("#nav a").forEach(a=>a.onclick=()=>$("#nav").classList.remove("open"));
+$("#form").onsubmit=e=>{e.preventDefault();$("#sent").style.display="block"};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+draw();
+</script>
+</body></html>
