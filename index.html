@@ -83,13 +83,32 @@ footer{background:#0c0d0e;color:rgba(255,255,255,.6);padding:44px 0;font-size:14
 .x{background:none;border:0;font-size:28px;line-height:1}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
 @media(max-width:900px){nav{display:none;position:absolute;top:84px;left:0;right:0;background:var(--paper);flex-direction:column;padding:20px 28px;gap:16px;border-bottom:1px solid var(--line)}nav.open{display:flex}.burger{display:block}.two,.pack,.prod,.quote{grid-template-columns:1fr;gap:40px}.pack .txt,.quote{padding:44px 28px}.strip .wrap{grid-template-columns:1fr 1fr}.strip div{border:0;padding:18px 0}.grid{grid-template-columns:1fr 1fr}.grid a.t{grid-row:auto;aspect-ratio:4/3}section{padding:72px 0}form{grid-template-columns:1fr;padding:24px}.stack img.b{right:0}.prod .pic{position:static}.hero:after{background:linear-gradient(0deg,rgba(13,14,15,.82),rgba(13,14,15,.2) 75%)}header img{height:42px}}
+
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+.card{background:#fff;border-radius:24px;overflow:hidden;border:1px solid var(--line);transition:transform .35s,box-shadow .35s;cursor:pointer;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px rgba(19,21,22,.14)}
+.card .ph{position:relative;aspect-ratio:1;background:linear-gradient(160deg,#f6f6f4,#e9eaec);overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:contain;padding:18px;transition:transform .6s}.card .ph img.cover{object-fit:cover;padding:0}.card:hover .ph img{transform:scale(1.06)}
+.tag{position:absolute;left:14px;top:14px;z-index:2;background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;border-radius:999px}.tag.amber{background:var(--amber);color:var(--ink)}
+.ci{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}.ci small{color:var(--mute);font-size:13px}.ci h3{font-size:20px;letter-spacing:-.02em;margin:4px 0 16px;line-height:1.2}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;flex-wrap:wrap}.row b{font-size:16px}
+.quick{border:0;background:var(--ink);color:#fff;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:700;transition:.2s}.quick:hover{background:var(--amber);color:var(--ink)}
+.assure{display:grid;grid-template-columns:repeat(4,1fr);margin-top:26px;border:1px solid var(--line);border-radius:22px;background:#fff}
+.assure div{padding:24px 22px;border-left:1px solid var(--line)}.assure div:first-child{border:0}.assure b{display:block;font-size:17px}.assure span{font-size:13.5px;color:var(--mute)}
+.shop{background:var(--mist)}#range{padding-bottom:70px}
+.item .q{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;margin-top:6px}.item .q button{width:28px;height:28px;text-decoration:none;font-size:15px;color:var(--ink)}.item .q span{width:22px;text-align:center;font-weight:700;font-size:13px}
+.co{display:none;padding:10px 26px;flex:1;overflow:auto}.co.on{display:grid;gap:12px;align-content:start}.co input,.co textarea{background:#fff;color:var(--ink);border:1.5px solid var(--line)}.co h5{font-size:16px;margin-top:6px}
+.done{display:none;padding:40px 26px;text-align:center;flex:1}.done.on{display:block}.done b{font-size:22px;display:block;margin-bottom:10px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:13px 22px;border-radius:999px;font-weight:600;font-size:14px;opacity:0;transition:.3s;z-index:70;pointer-events:none}.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr;gap:12px}.assure{grid-template-columns:1fr 1fr}.assure div{border:0}.ci{padding:14px}.ci h3{font-size:16px}.quick{width:100%;text-align:center}}
 </style>
 </head>
 <body>
 <div class="top"><div class="wrap"><a class="tel" href="tel:07710158581">07710 158581</a><a class="btn sm" href="#contact">Free Quote</a></div></div>
 <header><div class="wrap">
 <a href="#top"><img src="img/logo.png" alt="Midland Media Walls"></a>
-<nav id="nav"><a href="#about">About Us</a><a href="#packages">Media Wall Packages</a><a href="#work">Our Work</a><a href="#shop">Shop</a><a href="#testimonials">Testimonials</a><a href="#faq">FAQs</a><a href="#contact">Contact Us</a></nav>
+<nav id="nav"><a href="#range">Shop</a><a href="#packages">Media Wall Packages</a><a href="#work">Our Work</a><a href="#about">About Us</a><a href="#testimonials">Testimonials</a><a href="#faq">FAQs</a><a href="#contact">Contact Us</a></nav>
 <div style="display:flex;gap:10px;align-items:center"><button class="bag" id="bagBtn">Basket<b id="count">0</b></button><button class="burger" id="burger" aria-label="Menu">&#9776;</button></div>
 </div></header>
 
@@ -97,7 +116,7 @@ footer{background:#0c0d0e;color:rgba(255,255,255,.6);padding:44px 0;font-size:14
 <div class="wrap"><span class="eyebrow">Midland Media Walls</span>
 <h1>Professionally Built Media Walls</h1>
 <p>Midland Media Walls are the go to specialists in building your bespoke dream media wall. It's all we do!</p>
-<div class="cta"><a class="btn" href="#contact">Get a free quote</a><a class="btn ghost" href="#packages">View the package</a></div></div></div>
+<div class="cta"><a class="btn" href="#range">Shop panoramic fires</a><a class="btn ghost" href="#contact">Get a free quote</a></div></div></div>
 
 <div class="strip"><div class="wrap">
 <div><b>Over 30 years</b><span>in the fireplace industry</span></div>
@@ -106,15 +125,28 @@ footer{background:#0c0d0e;color:rgba(255,255,255,.6);padding:44px 0;font-size:14
 <div><b>Free quotes</b><span>bespoke designs to fit your room</span></div>
 </div></div>
 
-<section id="about"><div class="wrap two">
-<div class="rv"><span class="eyebrow ink">About us</span><h2>Honesty, integrity and experience</h2>
-<p class="lead">Midland Media Walls was founded by 2 individuals with over 30 years' experience in the fireplace industry and extensive experience in domestic design and build, with the sole aim of providing the complete solution to the perfect media wall.</p>
-<p class="lead" style="margin-top:18px">All our installation teams are made up of qualified electricians and experienced tradesmen in carpentry and plastering, and above all are customer service focused, ensuring a smooth and friendly experience for the client.</p>
-<a class="btn dark" style="margin-top:32px" href="#contact">Talk to us</a></div>
-<div class="stack rv"><img src="img/wall-a.jpg" alt="Media wall with shelving and fire"><img class="b" src="img/g2.jpg" alt="Media wall detail"></div>
+<section id="range"><div class="wrap"><div class="rv head"><div><span class="eyebrow ink">Shop the range</span><h2>Panoramic electric fires</h2></div><a class="btn dark" href="#shop">View full details</a></div>
+<div class="cards rv">
+<article class="card" data-m="1270mm / 50inch"><div class="ph"><span class="tag">3 sided glass</span><img src="img/panoramic.png" alt="Panoramic 1270 electric fire"></div><div class="ci"><small>Panoramic Range</small><h3>1270mm / 50inch</h3><div class="row"><b>From £1,299.00</b><button class="quick">Add to basket</button></div></div></article>
+<article class="card" data-m="1524mm / 60inch"><div class="ph"><span class="tag">3 sided glass</span><img src="img/panoramic.png" alt="Panoramic 1524 electric fire"></div><div class="ci"><small>Panoramic Range</small><h3>1524mm / 60inch</h3><div class="row"><b>From £1,499.00</b><button class="quick">Add to basket</button></div></div></article>
+<article class="card" data-m="1828mm / 72inch"><div class="ph"><span class="tag">3 sided glass</span><img src="img/panoramic.png" alt="Panoramic 1828 electric fire"></div><div class="ci"><small>Panoramic Range</small><h3>1828mm / 72inch</h3><div class="row"><b>From £1,699.00</b><button class="quick">Add to basket</button></div></div></article>
+<article class="card pk"><div class="ph"><span class="tag amber">Built for you</span><img class="cover" src="img/package.jpg" alt="Premium media wall package"></div><div class="ci"><small>Design and installation</small><h3>Premium Media Wall Package</h3><div class="row"><b>From £3,250.00</b><a class="quick" href="#contact">Free quote</a></div></div></article>
+</div>
+<div class="assure rv"><div><b>2 years</b><span>manufacturer warranty on every Panoramic fire</span></div><div><b>6 flame colours</b><span>with real cinderwood fuel effect</span></div><div><b>Remote control</b><span>11 ember and 11 down light colours</span></div><div><b>Fitted by us</b><span>as part of your media wall, or bought on its own</span></div></div>
 </div></section>
+<section id="shop" class="shop"><div class="wrap"><div class="rv"><span class="eyebrow ink">Product details</span><h2>Panoramic Range</h2></div>
+<div class="prod">
+<div class="pic rv"><img src="img/panoramic.png" alt="Panoramic Electric Fire"></div>
+<div class="rv"><h3>Choose your fire</h3><div class="from" id="price">£1,299.00</div>
+<p style="color:var(--mute)">Experience a whole new level of luxury with our Panoramic Electric Fires, designed to be the focal point of your media wall. These fires offer a stunning, wide view of realistic flames from three sides, creating a breathtaking feature in any room. With customisable flame colours, fuel bed colours and LED lighting, you can create the perfect ambiance at the touch of a button.</p>
+<div class="opt"><label>Models</label><div class="chips" id="models"><button class="on" data-v="1270mm / 50inch">1270mm / 50inch</button><button data-v="1524mm / 60inch">1524mm / 60inch</button><button data-v="1828mm / 72inch">1828mm / 72inch</button></div></div>
+<div class="opt"><label>Silver Birch &amp; Wood Chip Base</label><div class="chips" id="base"><button data-v="Yes">Yes</button><button class="on" data-v="No">No</button></div></div>
+<div class="buy"><div class="qty"><button id="minus">&minus;</button><span id="q">1</span><button id="plus">+</button></div><button class="btn dark" id="add" style="flex:1;justify-content:center">Add to basket</button></div>
+<ul class="feat"><li>Premium Panoramic Fire with 3 sided panoramic glass</li><li>6 flame colours and real cinderwood fuel effect</li><li>Thermostatically controlled 900 to 1800W concealed fan heater</li><li>Remote control with 11 ember colours and 11 down light colours</li><li>Memory function and timer, 0.5 to 8 hours</li><li>Comes with 2 years manufacturer warranty</li></ul>
+<div class="spec"><div><span>Models</span><span>1270 | 1524 | 1828 Panoramic</span></div><div><span>Width</span><span>1270mm | 1524mm | 1828mm</span></div><div><span>Height</span><span>470mm</span></div><div><span>Depth</span><span>270mm</span></div><div><span>Heater</span><span>900W to 1800W</span></div><div><span>Timer</span><span>0.5 hours to 8 hours</span></div><div><span>Flame</span><span>6 flame effects + brightness</span></div><div><span>Fuel bed</span><span>Real cinderwood, 11 colour variations</span></div><div><span>Lighting effects</span><span>11 down light colours</span></div></div>
+</div></div></div></section>
 
-<section id="packages" style="padding-top:20px"><div class="wrap"><div class="pack rv">
+<section id="packages"><div class="wrap"><div class="pack rv">
 <div class="txt"><span class="eyebrow">Premium Media Wall Package</span><h2>Includes hi-end branded electric fire</h2>
 <p style="color:rgba(255,255,255,.75)">Choose from one of our custom packages or alternatively a bespoke design to fit your requirements. All our designs include the following:</p>
 <ul><li>Wall mounted cantilever TV bracket</li><li>All required electrical points and sockets</li><li>Lighting (where applicable)</li><li>Electric fire and TV installation</li><li>Profile matched skirting (where possible)</li><li>Painted finish (optional extra)</li><li>British made fire with full parts and labour warranty, or the customer can supply their own</li></ul>
@@ -125,17 +157,13 @@ footer{background:#0c0d0e;color:rgba(255,255,255,.6);padding:44px 0;font-size:14
 <section id="work"><div class="wrap"><div class="rv"><span class="eyebrow ink">Our work</span><h2>Recently built media walls</h2><p class="lead">Every wall is designed around the room, the TV and the fire. Here are some of our finished installations.</p></div>
 <div class="grid rv"><a class="t"><img src="img/tall.jpg" alt="Finished media wall"></a><a><img src="img/g1.jpg" alt="Finished media wall"></a><a><img src="img/g3.jpg" alt="Finished media wall"></a><a><img src="img/g4.jpg" alt="Finished media wall"></a><a><img src="img/g5.jpg" alt="Finished media wall"></a><a><img src="img/g6.jpg" alt="Finished media wall"></a><a><img src="img/wall-b.jpg" alt="Finished media wall"></a></div></div></section>
 
-<section id="shop" class="shop"><div class="wrap"><div class="rv"><span class="eyebrow ink">Shop</span><h2>Panoramic electric fires</h2></div>
-<div class="prod">
-<div class="pic rv"><img src="img/panoramic.png" alt="Panoramic Electric Fire"></div>
-<div class="rv"><h3>Panoramic Range</h3><div class="from" id="price">£1,299.00</div>
-<p style="color:var(--mute)">Experience a whole new level of luxury with our Panoramic Electric Fires, designed to be the focal point of your media wall. These fires offer a stunning, wide view of realistic flames from three sides, creating a breathtaking feature in any room. With customisable flame colours, fuel bed colours and LED lighting, you can create the perfect ambiance at the touch of a button.</p>
-<div class="opt"><label>Models</label><div class="chips" id="models"><button class="on" data-v="1270mm / 50inch">1270mm / 50inch</button><button data-v="1524mm / 60inch">1524mm / 60inch</button><button data-v="1828mm / 72inch">1828mm / 72inch</button></div></div>
-<div class="opt"><label>Silver Birch &amp; Wood Chip Base</label><div class="chips" id="base"><button data-v="Yes">Yes</button><button class="on" data-v="No">No</button></div></div>
-<div class="buy"><div class="qty"><button id="minus">&minus;</button><span id="q">1</span><button id="plus">+</button></div><button class="btn dark" id="add" style="flex:1;justify-content:center">Add to basket</button></div>
-<ul class="feat"><li>Premium Panoramic Fire with 3 sided panoramic glass</li><li>6 flame colours and real cinderwood fuel effect</li><li>Thermostatically controlled 900 to 1800W concealed fan heater</li><li>Remote control with 11 ember colours and 11 down light colours</li><li>Memory function and timer, 0.5 to 8 hours</li><li>Comes with 2 years manufacturer warranty</li></ul>
-<div class="spec"><div><span>Models</span><span>1270 | 1524 | 1828 Panoramic</span></div><div><span>Width</span><span>1270mm | 1524mm | 1828mm</span></div><div><span>Height</span><span>470mm</span></div><div><span>Depth</span><span>270mm</span></div><div><span>Heater</span><span>900W to 1800W</span></div><div><span>Timer</span><span>0.5 hours to 8 hours</span></div><div><span>Flame</span><span>6 flame effects + brightness</span></div><div><span>Fuel bed</span><span>Real cinderwood, 11 colour variations</span></div><div><span>Lighting effects</span><span>11 down light colours</span></div></div>
-</div></div></div></section>
+<section id="about"><div class="wrap two">
+<div class="rv"><span class="eyebrow ink">About us</span><h2>Honesty, integrity and experience</h2>
+<p class="lead">Midland Media Walls was founded by 2 individuals with over 30 years' experience in the fireplace industry and extensive experience in domestic design and build, with the sole aim of providing the complete solution to the perfect media wall.</p>
+<p class="lead" style="margin-top:18px">All our installation teams are made up of qualified electricians and experienced tradesmen in carpentry and plastering, and above all are customer service focused, ensuring a smooth and friendly experience for the client.</p>
+<a class="btn dark" style="margin-top:32px" href="#contact">Talk to us</a></div>
+<div class="stack rv"><img src="img/wall-a.jpg" alt="Media wall with shelving and fire"><img class="b" src="img/g2.jpg" alt="Media wall detail"></div>
+</div></section>
 
 <section id="testimonials"><div class="wrap"><div class="quote rv">
 <div><span class="eyebrow ink">Some kind words from our customers</span><blockquote style="margin-top:18px">"The installation team filled me with confidence and the project ran smoothly from start to finish. They were proficient and extremely knowledgeable and I am 101% happy with the end result. I would highly recommend Midland Media Walls to anyone."<cite>Donna Hawkins</cite></blockquote></div>
@@ -159,7 +187,7 @@ footer{background:#0c0d0e;color:rgba(255,255,255,.6);padding:44px 0;font-size:14
 <footer><div class="wrap"><img src="img/logo.png" alt="Midland Media Walls"><span>Midland Media Walls. Professionally built media walls.</span><a href="tel:07710158581">07710 158581</a></div></footer>
 
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer"><header><h4>Your basket</h4><button class="x" id="close" aria-label="Close">&times;</button></header><div class="items" id="items"></div><div class="sum"><div><span>Total</span><span id="total">£0.00</span></div><button class="btn dark" id="checkout">Checkout</button><p id="note">Prices include the options you chose.</p></div></aside>
+<aside class="drawer" id="drawer"><header><h4>Your basket</h4><button class="x" id="close" aria-label="Close">&times;</button></header><div class="items" id="items"></div><form class="co" id="co"><h5>Your details</h5><input placeholder="Full name" required><input type="email" placeholder="Email address" required><input type="tel" placeholder="Telephone number" required><input placeholder="Delivery postcode" required><textarea rows="3" placeholder="Delivery address"></textarea><button class="btn dark" style="justify-content:center">Place order request</button><button type="button" id="back" style="background:none;border:0;text-decoration:underline;color:#5d6468">Back to basket</button></form><div class="done" id="done"><b>Thank you</b><p style="color:#5d6468">This is a preview of the new site, so no order has been placed and no payment taken. Call 07710 158581 to order today.</p></div><div class="sum"><div><span>Total</span><span id="total">£0.00</span></div><button class="btn dark" id="checkout">Checkout</button><p id="note">Prices include the options you chose.</p></div></aside><div class="toast" id="toast">Added to your basket</div>
 
 <script>
 const P={"1270mm / 50inch":{Yes:1329,No:1299},"1524mm / 60inch":{Yes:1529,No:1499},"1828mm / 72inch":{Yes:1729,No:1699}};
@@ -169,13 +197,20 @@ function pick(id,set){document.querySelectorAll(id+" button").forEach(b=>b.oncli
 pick("#models",v=>model=v);pick("#base",v=>base=v);
 $("#plus").onclick=()=>{$("#q").textContent=++q};$("#minus").onclick=()=>{q=Math.max(1,q-1);$("#q").textContent=q};
 function draw(){localStorage.setItem("mmw-cart",JSON.stringify(cart));$("#count").textContent=cart.reduce((a,i)=>a+i.q,0);
-$("#items").innerHTML=cart.length?cart.map((i,k)=>`<div class="item"><img src="img/panoramic.png" alt=""><div><b>Panoramic Range</b><small>${i.model}</small><small>Silver birch base: ${i.base}</small><small>Qty ${i.q}</small><button data-k="${k}">Remove</button></div><b>${gbp(P[i.model][i.base]*i.q)}</b></div>`).join(""):'<p style="padding:30px 0;color:#5d6468">Your basket is empty.</p>';
+$("#items").innerHTML=cart.length?cart.map((i,k)=>`<div class="item"><img src="img/panoramic.png" alt=""><div><b>Panoramic Range</b><small>${i.model}</small><small>Silver birch base: ${i.base}</small><span class="q"><button data-d="-1" data-k="${k}">&minus;</button><span>${i.q}</span><button data-d="1" data-k="${k}">+</button></span> <button data-r="${k}">Remove</button></div><b>${gbp(P[i.model][i.base]*i.q)}</b></div>`).join(""):'<p style="padding:30px 0;color:#5d6468">Your basket is empty.</p>';
 $("#total").textContent=gbp(cart.reduce((a,i)=>a+P[i.model][i.base]*i.q,0));
-document.querySelectorAll("#items button").forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.k,1);draw()})}
-function open(o){$("#drawer").classList.toggle("open",o);$("#scrim").classList.toggle("open",o)}
-$("#add").onclick=()=>{const f=cart.find(i=>i.model==model&&i.base==base);f?f.q+=q:cart.push({model,base,q});draw();open(true)};
+document.querySelectorAll("#items [data-r]").forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.r,1);draw()});
+document.querySelectorAll("#items [data-d]").forEach(b=>b.onclick=()=>{const i=cart[+b.dataset.k];i.q+=+b.dataset.d;if(i.q<1)cart.splice(+b.dataset.k,1);draw()})}
+function step(n){$("#items").style.display=n==0?"":"none";$("#co").classList.toggle("on",n==1);$("#done").classList.toggle("on",n==2);document.querySelector(".sum").style.display=n==0?"":"none"}
+function open(o){if(o)step(0);$("#drawer").classList.toggle("open",o);$("#scrim").classList.toggle("open",o)}
+function toast(){const t=$("#toast");t.classList.add("on");setTimeout(()=>t.classList.remove("on"),1800)}
+function addItem(m,b,n){const f=cart.find(i=>i.model==m&&i.base==b);f?f.q+=n:cart.push({model:m,base:b,q:n});draw()}
+$("#add").onclick=()=>{addItem(model,base,q);open(true)};
+document.querySelectorAll(".card[data-m]").forEach(c=>{c.querySelector(".quick").onclick=e=>{e.stopPropagation();addItem(c.dataset.m,"No",1);toast()};c.onclick=()=>{document.querySelector(`#models button[data-v="${c.dataset.m}"]`).click();location.hash="#shop"}});
+document.querySelector(".card.pk").onclick=()=>location.hash="#contact";
 $("#bagBtn").onclick=()=>open(true);$("#close").onclick=$("#scrim").onclick=()=>open(false);
-$("#checkout").onclick=()=>{$("#note").textContent=cart.length?"Checkout will be connected when the new site goes live. Call 07710 158581 to order today.":"Add a fire to your basket first."};
+$("#checkout").onclick=()=>{cart.length?step(1):$("#note").textContent="Add a fire to your basket first."};
+$("#back").onclick=()=>step(0);$("#co").onsubmit=e=>{e.preventDefault();step(2)};
 $("#burger").onclick=()=>$("#nav").classList.toggle("open");document.querySelectorAll("#nav a").forEach(a=>a.onclick=()=>$("#nav").classList.remove("open"));
 $("#form").onsubmit=e=>{e.preventDefault();$("#sent").style.display="block"};
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".rv").forEach(e=>io.observe(e));
